@@ -1,5 +1,5 @@
 {
- "fonte": "Pacotes históricos do INMET (portal.inmet.gov.br/dadoshistoricos), atualizado em 2026-11-23T18:54:47-03:00",
+ "fonte": "Pacotes históricos do INMET (portal.inmet.gov.br/dadoshistoricos), atualizado em 2026-11-30T20:10:23-03:00",
  "estacoes": [
   {
    "codigo": "A736",
@@ -154,15 +154,6 @@
    "fundacao": "2007-06-25",
    "inicio_dados": "2007-06-28",
    "fim_dados": "2026-10-31"
-  },
-  {
-   "codigo": "C891",
-   "nome": "CRIOSFERA",
-   "lat": -84.0,
-   "lon": -79.49416666,
-   "alt": 1285.0,
-   "fundacao": "2012-01-09",
-   "uf": "SP"
   },
   {
    "codigo": "A762",
