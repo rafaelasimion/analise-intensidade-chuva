@@ -5,7 +5,7 @@
  *        (ex.: sigla 'PLUVIA-SP', nome 'Chuva e balanço hídrico em São Paulo').
  */
 export const SITE = {
-  sigla: '',
+  sigla: 'PLUVIO',
   nome: 'Chuva e balanço hídrico',
   descricao: 'Postos meteorológicos da ESALQ/USP e do INMET no estado de São Paulo',
 };
