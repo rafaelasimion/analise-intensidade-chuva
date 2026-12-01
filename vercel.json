@@ -8,7 +8,7 @@
     "api/index.py": {
       "maxDuration": 60,
       "includeFiles": "{hidro/**,dados/**}",
-      "excludeFiles": "{node_modules,src,dist,public,tests,scripts,legado,.github}/**"
+      "excludeFiles": "{node_modules/**,src/**,dist/**,public/**,tests/**,scripts/**,legado/**,.github/**,dados/inmet/horario/*/200?.csv.gz,dados/inmet/horario/*/201[0-5].csv.gz}"
     }
   },
   "rewrites": [
