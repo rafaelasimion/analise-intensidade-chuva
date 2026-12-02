@@ -1,6 +1,6 @@
 /*
   Papel milimetrado + tinta azul.
-  Uma família (Archivo, eixo de largura): títulos largos, tabelas estreitas.
+  Texto e números em Archivo; títulos em Outfit.
   O único elemento "forte" da página é o pluviograma do painel.
 */
 
@@ -20,6 +20,7 @@
   --chuva: #2a78d6;
   --foco: #2a78d6;
   --fonte: 'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fonte-titulo: 'Outfit Variable', 'Archivo Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
   --raio: 6px;
   --largura: 1240px;
@@ -50,6 +51,7 @@ h1,
 h2,
 h3 {
   margin: 0;
+  font-family: var(--fonte-titulo);
   color: var(--tinta);
   line-height: 1.15;
 }
@@ -133,13 +135,13 @@ code {
 }
 
 .topo__nome {
+  font-family: var(--fonte-titulo);
   display: inline-flex;
   align-items: center;
   gap: 10px;
   color: var(--tinta);
   font-size: 20px;
   font-weight: 700;
-  font-stretch: 112%;
   letter-spacing: -0.01em;
   text-decoration: none;
 }
@@ -224,7 +226,6 @@ code {
 .pagina__titulo {
   font-size: clamp(32px, 4.6vw, 50px);
   font-weight: 720;
-  font-stretch: 125%;
   letter-spacing: -0.02em;
 }
 
@@ -252,7 +253,6 @@ code {
   margin-bottom: 12px;
   font-size: 22px;
   font-weight: 650;
-  font-stretch: 112%;
 }
 
 .secao__topo .secao__titulo {
@@ -263,7 +263,6 @@ code {
   margin: 28px 0 10px;
   font-size: 17px;
   font-weight: 650;
-  font-stretch: 108%;
 }
 
 .secao__texto {
@@ -509,7 +508,6 @@ code {
   margin-bottom: 10px;
   font-size: 22px;
   font-weight: 650;
-  font-stretch: 112%;
 }
 
 /* ------------------------------------------------------------------ */
@@ -593,7 +591,6 @@ code {
 .grafico__titulo {
   font-size: 18px;
   font-weight: 650;
-  font-stretch: 108%;
 }
 
 .grafico__nota {
@@ -861,7 +858,6 @@ pre.codigo {
 .relatorio__titulo {
   font-size: 24px;
   font-weight: 650;
-  font-stretch: 112%;
 }
 
 .relatorio__meta {
@@ -889,7 +885,6 @@ pre.codigo {
 .mapa-topo__titulo {
   font-size: clamp(30px, 4.4vw, 50px);
   font-weight: 720;
-  font-stretch: 125%;
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
@@ -1088,10 +1083,10 @@ pre.codigo {
 }
 
 .lado__nome {
+  font-family: var(--fonte-titulo);
   margin-top: 2px;
   font-size: clamp(24px, 2.6vw, 30px);
   font-weight: 700;
-  font-stretch: 116%;
   letter-spacing: -0.01em;
 }
 
@@ -1500,7 +1495,6 @@ pre.codigo {
   margin: 44px 0 10px;
   font-size: 24px;
   font-weight: 650;
-  font-stretch: 112%;
 }
 
 .texto h3 {

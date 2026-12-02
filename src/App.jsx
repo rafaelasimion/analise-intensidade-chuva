@@ -107,7 +107,7 @@ export default function App() {
           <Link to="/metodos">Métodos</Link>; API em <a href="/api/docs">/api/docs</a>.
         </p>
         <p>
-          <a href="https://github.com/rafaelasimion/analise-intensidade-chuva" target="_blank" rel="noreferrer">
+          <a href="https://github.com/rafaelasimion/pluvio" target="_blank" rel="noreferrer">
             Código no GitHub
           </a>
         </p>

@@ -31,7 +31,7 @@ from hidro.balanco import calcular_balanco  # noqa: E402
 from hidro.config import DIR_DADOS, ESALQ, VARIAVEIS  # noqa: E402
 
 app = FastAPI(
-    title="Análise hidrológica – ESALQ e postos de SP",
+    title="PLUVIO – chuva e balanço hídrico dos postos de SP",
     version=__version__,
     docs_url="/api/docs",
     openapi_url="/api/openapi.json",
